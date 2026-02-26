@@ -1,0 +1,5 @@
+user_id,weekly_text,avg_work_hours,meeting_count,task_delay,burnout_level
+U001,"Feeling tired and overwhelmed by deadlines",52,16,4,High
+U002,"Work is manageable and I feel motivated",40,8,1,Low
+U003,"Constant pressure and no time to rest",55,20,5,High
+U004,"Some stress but overall okay",45,12,2,Medium
